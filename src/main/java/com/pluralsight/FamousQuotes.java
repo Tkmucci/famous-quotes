@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class FamousQuotes {
 
     static Scanner userInput = new Scanner(System.in);
-    static int quoteChoiceNumber;
+    static int quoteChoiceNumber = 1;
 
     public static void main(String[] args) {
         //creating an array of strings to store 10 quotes,
@@ -18,19 +18,34 @@ public class FamousQuotes {
         quotes[3] = "The only limit to our realization of tomorrow will be our doubts of today. - Franklin D. Roosevelt";
         quotes[4] = "The only thing we have to fear is fear itself. - Franklin D. Roosevelt";
         quotes[5] = "The future belongs to those who believe in the beauty of their dreams. - Eleanor Roosevelt";
-        quotes[6] = "The only way to do great work is to love what you do. - Steve Jobs";
-        quotes[7] = "The only way to do great work is to love what you do. - Steve Jobs";
-        quotes[8] = "The only way to do great work is to love what you do. - Steve Jobs";
-        quotes[9] = "The only way to do great work is to love what you do. - Steve Jobs";
+        quotes[6] = "Remember to work hard, and be kind to others. - Steve Jobs";
+        quotes[7] = "Success is not final, failure is not fatal: It is the courage to continue that counts. - Winston Churchill";
+        quotes[8] = "It's always light at the end of the tunnel. - Albert Einstein";
+        quotes[9] = "Believe you can and you're halfway there. - Theodore Roosevelt";
 
 //        int quoteNumber = 1;
 //        for (int i = 0; i < quotes.length; i++) {
 //            System.out.println(quoteNumber ++ + ".) " + quotes[i] + "\n");
 //        }
 
-        System.out.print("Pick a number between 1 and 10 for a quote: ");
-        quoteChoiceNumber = userInput.nextInt();
-        System.out.println(quotes[quoteChoiceNumber - 1]);
+        while (quoteChoiceNumber != 0) {
+            try {
+                System.out.print("Pick a number between 1 and 10 for a quote: ");
+                quoteChoiceNumber = userInput.nextInt();
+                System.out.println(quotes[quoteChoiceNumber - 1]);
+
+            } catch (Exception e) {
+
+                System.out.println("Invalid input. Please enter a number between 1 and 10.");
+
+            }
+            userInput.nextLine();
+
+            System.out.println("Enter 0 to exit.");
+
+            System.out.println("\nWant to try again?");
+
+        }
 
 
     }
