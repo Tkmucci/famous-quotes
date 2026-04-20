@@ -29,21 +29,33 @@ public class FamousQuotes {
 //        }
 
         while (quoteChoiceNumber != 0) {
-            try {
-                System.out.print("Pick a number between 1 and 10 for a quote: ");
-                quoteChoiceNumber = userInput.nextInt();
-                System.out.println(quotes[quoteChoiceNumber - 1]);
 
-            } catch (Exception e) {
+            //Getting a random quote
+            quoteChoiceNumber = (int)(Math.random() * 10) + 1;
+            System.out.println(quotes[quoteChoiceNumber - 1]);
 
-                System.out.println("Invalid input. Please enter a number between 1 and 10.");
 
-            }
-            userInput.nextLine();
+
+//            try {
+//                System.out.print("Pick a number between 1 and 10 for a quote: ");
+//                quoteChoiceNumber = userInput.nextInt();
+//                System.out.println(quotes[quoteChoiceNumber - 1]);
+//
+//            } catch (Exception e) {
+//
+//                System.out.println("Invalid input. Please enter a number between 1 and 10.");
+//
+//            }
+//            userInput.nextLine();
 
             System.out.println("Enter 0 to exit.");
 
-            System.out.println("\nWant to try again?");
+            System.out.print("\nWant to try again? (1): ");
+            quoteChoiceNumber = userInput.nextInt();
+            System.out.println("\n");
+
+
+
 
         }
 
