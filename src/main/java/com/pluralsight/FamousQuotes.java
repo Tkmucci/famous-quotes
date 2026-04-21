@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class FamousQuotes {
 
+    //Declaring all my reusable variables here
     static Scanner userInput = new Scanner(System.in);
     static int quoteChoiceNumber = 1;
 
@@ -28,6 +29,7 @@ public class FamousQuotes {
 //            System.out.println(quoteNumber ++ + ".) " + quotes[i] + "\n");
 //        }
 
+        //Looping through the array of quotes and printing them out to the user, one at a time, based on the number they choose
         while (quoteChoiceNumber != 0) {
 
             //Getting a random quote
@@ -48,8 +50,10 @@ public class FamousQuotes {
 //            }
 //            userInput.nextLine();
 
+
             System.out.println("Enter 0 to exit.");
 
+            //Asking the user if they want to try again
             System.out.print("\nWant to try again? (1): ");
             quoteChoiceNumber = userInput.nextInt();
             System.out.println("\n");
